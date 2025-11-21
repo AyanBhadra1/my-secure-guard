@@ -10,12 +10,13 @@ let selectedDevice = null;
 
 // Firebase configuration
 const firebaseConfig = {
-    apiKey: "your-api-key-here",
-    authDomain: "your-project.firebaseapp.com",
-    databaseURL: "https://your-project-default-rtdb.firebaseio.com",
-    projectId: "your-project-id",
-    storageBucket: "your-project.appspot.com",
-    messagingSenderId: "123456789"
+    apiKey: "AIzaSyBlGVMLLil-PSoWt6DpOEdSnRn8KWKLuho",
+    authDomain: "myantitheft-e1a99.firebaseapp.com",
+    databaseURL: "https://myantitheft-e1a99-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "myantitheft-e1a99",
+    storageBucket: "myantitheft-e1a99.firebasestorage.app",
+    messagingSenderId: "947667174212",
+    appId: "1:947667174212:web:bb3303eab382e754918d11"
 };
 
 // Initialize Firebase
